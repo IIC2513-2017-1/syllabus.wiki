@@ -1,5 +1,3 @@
-# How to Git
-
 [Git] es un sistema distribuido de control de versiones,
 utilizado principalmente para el desarrollo de software.  
 Actualmente, Git es usado por grandes organizaciones,
