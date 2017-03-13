@@ -32,7 +32,7 @@ sudo apt-get upgrade
 Lo siguiente será instalar las dependencias necesarias para instalar Ruby.
 
 ```bash=
-sudo apt-get install git-core curl zlib1g-dev build-essential libssl-dev libreadline-dev libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt1-dev libcurl4-openssl-dev python-software-properties libffi-dev nodejs
+sudo apt-get install git-core curl zlib1g-dev build-essential libssl-dev libreadline-dev libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt1-dev libcurl4-openssl-dev python-software-properties libffi-dev
 ```
 
 Ahora instalaremos [`rbenv`](https://github.com/rbenv/rbenv) para la gestión de versiones de Ruby. También existe [`rvm`](https://github.com/rvm/rvm), sin embargo debido a que `rbenv` es más liviano y genera menos cambios en la instalación, en este tutorial instalaremos `rbenv`.
@@ -70,7 +70,7 @@ Para instalar Rails, debemos asegurarnos de tener todas las dependencias necesar
 
 ```bash=
 curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
-sudo apt-get install -y nodejs
+sudo apt-get install nodejs
 ```
 
 Ahora se instalará Rails como un paquete (o gema, como les llamaremos a lo largo del curso):
