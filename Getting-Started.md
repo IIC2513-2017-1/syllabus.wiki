@@ -1,10 +1,9 @@
 La siguiente sección tiene por objetivo guiarte en la instalación estandarizada de [Ruby on Rails](http://rubyonrails.org/):
 
-      | Versión
------ | -------
-Ruby  | 2.4.0
-Rails | 5.0.2
-
+|       | Versión |
+|:-----:|:-------:|
+|  Ruby |  2.4.0  |
+| Rails |  5.0.2  |
 
 * [Pre-requisitos](#pre-requisitos)
 * [Ubuntu](#ubuntu)
