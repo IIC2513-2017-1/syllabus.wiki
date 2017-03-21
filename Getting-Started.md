@@ -142,6 +142,6 @@ Para verificar que la instalación de `bundler` fue exitosa puedes ejecutar el c
 
 ## Windows
 No es recomendable instalar Ruby on Rails directamente en Windows, principalmente porque algunas gemas importantes no funcionan en este sistema. Dado lo anterior, se ofrecen 3 alternativas al usuario de Windows que no desea perder su SO principal:
- - **Usar un contenedor de Docker**
+ - **Usar un contenedor de Docker**: [Quickstart: Compose and Rails](https://docs.docker.com/compose/rails/)
  - **Usar una máquina virtual**: Usa más recursos que los contenedores de Docker, pero ofrece la ventaja de tener todo el sistema operativo que se esta emulando. Una opción es [VirtualBox](https://www.virtualbox.org/).
  - **Usar Dual-boot**: Opción más práctica para quienes trabajan tanto con sistemas basados en Linux como con Windows. Dado que el fin de este tutorial no es explicar como tener Dual-boot, se recomienda leer el siguiente link [Install Ubuntu 16.04 alongside with Windows 10 or 8 in dual boot](http://www.tecmint.com/install-ubuntu-16-04-alongside-with-windows-10-or-8-in-dual-boot/).
