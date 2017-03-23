@@ -1,14 +1,16 @@
 La siguiente sección tiene por objetivo guiarte en la instalación estandarizada de [Ruby on Rails](http://rubyonrails.org/):
 
-|       | Versión |
-|:-----:|:-------:|
-|  Ruby |  2.4.0  |
-| Rails |  5.0.2  |
+|          | Versión |
+|:--------:|:-------:|
+|     Ruby |  2.4.0  |
+|    Rails |  5.0.2  |
+| Postgres |  9.6.2  |
 
 * [Pre-requisitos](#pre-requisitos)
 * [Ubuntu](#ubuntu)
 * [Mac](#mac)
 * [Windows](#windows)
+* [Postgres](#postgres)
 
 
 ## Pre-requisitos
@@ -145,3 +147,7 @@ No es recomendable instalar Ruby on Rails directamente en Windows, principalment
  - **Usar un contenedor de Docker**: [Quickstart: Compose and Rails](https://docs.docker.com/compose/rails/)
  - **Usar una máquina virtual**: Usa más recursos que los contenedores de Docker, pero ofrece la ventaja de tener todo el sistema operativo que se esta emulando. Una opción es [VirtualBox](https://www.virtualbox.org/).
  - **Usar Dual-boot**: Opción más práctica para quienes trabajan tanto con sistemas basados en Linux como con Windows. Dado que el fin de este tutorial no es explicar como tener Dual-boot, se recomienda leer el siguiente link [Install Ubuntu 16.04 alongside with Windows 10 or 8 in dual boot](http://www.tecmint.com/install-ubuntu-16-04-alongside-with-windows-10-or-8-in-dual-boot/).
+
+## Postgres
+
+En [este tutorial](https://www.digitalocean.com/community/tutorials/how-to-setup-ruby-on-rails-with-postgres) se explica cómo configurar RoR con Postgres.
