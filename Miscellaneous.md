@@ -9,3 +9,6 @@ En esta sección se encuentran lecturas y herramientas que podrían ser de inter
 # Herramientas
 * [Built With](https://builtwith.com/)
 * [Bundler](http://bundler.io/docs.html)
+
+# Extras
+* [Ode to My Family](https://twitter.com/abt_programming/status/841251635292700672)
