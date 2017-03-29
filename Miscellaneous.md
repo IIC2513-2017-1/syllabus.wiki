@@ -5,6 +5,7 @@ En esta sección se encuentran lecturas y herramientas que podrían ser de inter
 * [A Brief History of JavaScript](https://auth0.com/blog/a-brief-history-of-javascript/)
 * [Introducción a la web](https://github.com/nebil/intro-a-la-web)
 * [Understanding Ruby GC through GC.stat](https://www.speedshop.co/2017/03/09/a-guide-to-gc-stat.html)
+* [N+1 Queries or Memory Problems: Why not Solve Both?](https://blog.heroku.com/solving-n-plus-one-queries)
 
 # Herramientas
 * [Built With](https://builtwith.com/)
