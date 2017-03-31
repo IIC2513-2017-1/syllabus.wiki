@@ -150,4 +150,4 @@ No es recomendable instalar Ruby on Rails directamente en Windows, principalment
 
 ## Postgres
 
-En [este tutorial](https://www.digitalocean.com/community/tutorials/how-to-setup-ruby-on-rails-with-postgres) se explica cómo configurar RoR con Postgres.
+En [este tutorial](https://www.digitalocean.com/community/tutorials/how-to-setup-ruby-on-rails-with-postgres) se explica cómo configurar RoR con Postgres. Si el enlace anterior no es de utilidad, [acá](https://www.digitalocean.com/community/tutorials/how-to-use-postgresql-with-your-ruby-on-rails-application-on-ubuntu-14-04) hay otra alternativa.
