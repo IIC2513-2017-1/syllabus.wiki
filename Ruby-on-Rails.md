@@ -4,3 +4,4 @@ Compilado con los enlaces al contenido que vemos en clases sobre el framework Ra
 * [Rails Routing from the Outside In](http://guides.rubyonrails.org/routing.html)
 * [Active Record Migrations](http://edgeguides.rubyonrails.org/active_record_migrations.html)
 * [Active Record Validations](http://guides.rubyonrails.org/active_record_validations.html)
+* [Form Helpers](http://guides.rubyonrails.org/form_helpers.html)
