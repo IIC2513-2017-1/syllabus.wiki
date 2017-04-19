@@ -8,6 +8,10 @@ En esta sección se encuentran lecturas y herramientas que podrían ser de inter
 * [N+1 Queries or Memory Problems: Why not Solve Both?](https://blog.heroku.com/solving-n-plus-one-queries)
 * [Increasing Application Performance with HTTP Cache Headers](https://devcenter.heroku.com/articles/increasing-application-performance-with-http-cache-headers)
 * [Rails Validations vs Postgres Check Constraints](http://naildrivin5.com/blog/2015/11/15/rails-validations-vs-postgres-check-constraints.html)
+* Web Server and App Server
+  * [A Web Server vs. An App Server](http://stackoverflow.com/a/4113570)
+  * [Ruby on Rails Server options](http://stackoverflow.com/a/4113570)
+  * [Ruby Default Web Server](https://devcenter.heroku.com/articles/ruby-default-web-server)
 
 # Herramientas
 * [Built With](https://builtwith.com/)
