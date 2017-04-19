@@ -15,6 +15,7 @@ En esta sección se encuentran lecturas y herramientas que podrían ser de inter
 * [GTmetrix](https://gtmetrix.com/)
 * [Regex101](https://regex101.com/)
 * [Repl](https://repl.it/)
+* [Awesome Ruby](https://github.com/markets/awesome-ruby)
 
 # Extras
 * [Ode to My Family](https://twitter.com/abt_programming/status/841251635292700672)
