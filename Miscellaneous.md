@@ -20,6 +20,8 @@ En esta sección se encuentran lecturas y herramientas que podrían ser de inter
 * [Regex101](https://regex101.com/)
 * [Repl](https://repl.it/)
 * [Awesome Ruby](https://github.com/markets/awesome-ruby)
+* [Markup Validation Service](https://validator.w3.org/)
+* [Can I use...?](http://caniuse.com/)
 
 # Extras
 * [Ode to My Family](https://twitter.com/abt_programming/status/841251635292700672)
