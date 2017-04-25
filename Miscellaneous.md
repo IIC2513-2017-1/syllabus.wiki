@@ -12,6 +12,7 @@ En esta sección se encuentran lecturas y herramientas que podrían ser de inter
   * [A Web Server vs. An App Server](http://stackoverflow.com/a/4113570)
   * [Ruby on Rails Server options](http://stackoverflow.com/a/4113570)
   * [Ruby Default Web Server](https://devcenter.heroku.com/articles/ruby-default-web-server)
+* [localStorage, sessionStorage, session and cookies](http://stackoverflow.com/a/19869560)
 
 # Herramientas
 * [Built With](https://builtwith.com/)
@@ -22,6 +23,7 @@ En esta sección se encuentran lecturas y herramientas que podrían ser de inter
 * [Awesome Ruby](https://github.com/markets/awesome-ruby)
 * [Markup Validation Service](https://validator.w3.org/)
 * [Can I use...?](http://caniuse.com/)
+* [WhatIsMyBrowser](https://www.whatismybrowser.com/)
 
 # Extras
 * [Ode to My Family](https://twitter.com/abt_programming/status/841251635292700672)
