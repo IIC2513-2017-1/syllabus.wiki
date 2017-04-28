@@ -10,6 +10,7 @@
 * [Bullet](https://github.com/flyerhzm/bullet)
 * [bundler-audit](https://github.com/rubysec/bundler-audit)
 * [Byebug](https://github.com/deivid-rodriguez/byebug)
+* [CarrierWave](https://github.com/carrierwaveuploader/carrierwave)
 * [Clockwork](https://github.com/Rykian/clockwork)
 * [factory_girl](https://github.com/thoughtbot/factory_girl)
 * [Faker](https://github.com/stympy/faker)
