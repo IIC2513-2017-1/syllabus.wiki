@@ -7,3 +7,5 @@ Compilado con los enlaces al contenido que vemos en clases sobre el framework Ra
 * [Form Helpers](http://guides.rubyonrails.org/form_helpers.html)
 * [Active Record Associations](http://guides.rubyonrails.org/association_basics.html)
 * [Layouts and Rendering in Rails](http://edgeguides.rubyonrails.org/layouts_and_rendering.html)
+* [Cookies](http://guides.rubyonrails.org/action_controller_overview.html#cookies)
+* [Session](http://guides.rubyonrails.org/action_controller_overview.html#session)
