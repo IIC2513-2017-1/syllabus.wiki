@@ -14,6 +14,8 @@ En esta sección se encuentran lecturas y herramientas que podrían ser de inter
   * [Ruby Default Web Server](https://devcenter.heroku.com/articles/ruby-default-web-server)
 * [localStorage, sessionStorage, session and cookies](http://stackoverflow.com/a/19869560)
 * [Migrating from Heroku to AWS: Our Story](https://medium.com/adstage-engineering/migrating-from-heroku-to-aws-our-story-80084d31025e)
+* [Why Docker?](https://codeschool.com/blog/2017/04/14/why-docker/)
+* [Ruby on Rails: the Bad and Good parts](https://rosenfeld.herokuapp.com/en/articles/ruby-rails/2017-05-03-ruby-on-rails-the-bad-and-good-parts)
 
 # Herramientas
 * [Built With](https://builtwith.com/)
