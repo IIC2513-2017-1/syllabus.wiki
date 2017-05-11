@@ -9,3 +9,5 @@ Compilado con los enlaces al contenido que vemos en clases sobre el framework Ra
 * [Layouts and Rendering in Rails](http://edgeguides.rubyonrails.org/layouts_and_rendering.html)
 * [Cookies](http://guides.rubyonrails.org/action_controller_overview.html#cookies)
 * [Session](http://guides.rubyonrails.org/action_controller_overview.html#session)
+* [Active Record Query Interface](http://guides.rubyonrails.org/active_record_querying.html)
+  * [Scopes](http://guides.rubyonrails.org/active_record_querying.html#scopes)
