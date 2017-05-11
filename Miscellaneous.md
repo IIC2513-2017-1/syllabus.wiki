@@ -16,6 +16,7 @@ En esta sección se encuentran lecturas y herramientas que podrían ser de inter
 * [Migrating from Heroku to AWS: Our Story](https://medium.com/adstage-engineering/migrating-from-heroku-to-aws-our-story-80084d31025e)
 * [Why Docker?](https://codeschool.com/blog/2017/04/14/why-docker/)
 * [Ruby on Rails: the Bad and Good parts](https://rosenfeld.herokuapp.com/en/articles/ruby-rails/2017-05-03-ruby-on-rails-the-bad-and-good-parts)
+* [Scope vs Class Methods](http://www.square63.com/scope-vs-class-methods/)
 
 # Herramientas
 * [Built With](https://builtwith.com/)
