@@ -39,6 +39,7 @@
 * [rspec-rails](https://github.com/rspec/rspec-rails)
 * [RuboCop](https://github.com/bbatsov/rubocop)
 * [sass-rails](https://github.com/rails/sass-rails)
+* [Searchkick](https://github.com/ankane/searchkick)
 * [Seed Dump](https://github.com/rroblak/seed_dump)
 * [SimpleCov](https://github.com/colszowka/simplecov)
 * [Simple Form](https://github.com/plataformatec/simple_form)
