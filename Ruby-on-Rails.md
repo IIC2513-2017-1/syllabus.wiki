@@ -11,3 +11,6 @@ Compilado con los enlaces al contenido que vemos en clases sobre el framework Ra
 * [Session](http://guides.rubyonrails.org/action_controller_overview.html#session)
 * [Active Record Query Interface](http://guides.rubyonrails.org/active_record_querying.html)
   * [Scopes](http://guides.rubyonrails.org/active_record_querying.html#scopes)
+* [Action Mailer Basics](http://guides.rubyonrails.org/action_mailer_basics.html)
+* [Working with JavaScript in Rails](http://guides.rubyonrails.org/working_with_javascript_in_rails.html)
+* [The Asset Pipeline](http://guides.rubyonrails.org/asset_pipeline.html)
