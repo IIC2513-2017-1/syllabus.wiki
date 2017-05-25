@@ -19,6 +19,7 @@ En esta sección se encuentran lecturas y herramientas que podrían ser de inter
 * [Scope vs Class Methods](http://www.square63.com/scope-vs-class-methods/)
 * [Rails Asset Pipeline Simple Guide](https://designcode.commandrun.com/rails-asset-pipeline-simple-guide-830e2e666f6c)
 * [Code School RoR Cheatsheet](http://courseware.codeschool.com/rails_for_zombies_2_cheatsheets.pdf)
+* [Migrating From jQuery to Vanilla Javascript](https://gorails.com/episodes/migrating-from-jquery-to-vanilla-javascript)
 
 # Herramientas
 * [Built With](https://builtwith.com/)
