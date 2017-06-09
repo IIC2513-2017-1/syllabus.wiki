@@ -24,6 +24,7 @@ En esta sección se encuentran lecturas y herramientas que podrían ser de inter
 Ubuntu 16.04 Xenial Xerus](https://gorails.com/deploy/ubuntu/16.04)
 * [Creating a Heroku-like Deployment Solution with Docker](https://semaphoreci.com/community/tutorials/creating-a-heroku-like-deployment-solution-with-docker)
 * [Secure your site with HTTPS](https://support.google.com/webmasters/answer/6073543?hl=en)
+* [Innocent Code](http://innocentcode.thathost.com/)
 
 # Herramientas
 * [Built With](https://builtwith.com/)
