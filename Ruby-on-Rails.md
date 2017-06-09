@@ -14,3 +14,5 @@ Compilado con los enlaces al contenido que vemos en clases sobre el framework Ra
 * [Action Mailer Basics](http://guides.rubyonrails.org/action_mailer_basics.html)
 * [Working with JavaScript in Rails](http://guides.rubyonrails.org/working_with_javascript_in_rails.html)
 * [The Asset Pipeline](http://guides.rubyonrails.org/asset_pipeline.html)
+* [Using Rails for API-only Applications](http://edgeguides.rubyonrails.org/api_app.html)
+* [Ruby on Rails Security Guide](http://guides.rubyonrails.org/security.html)
