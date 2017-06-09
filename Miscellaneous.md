@@ -20,6 +20,10 @@ En esta sección se encuentran lecturas y herramientas que podrían ser de inter
 * [Rails Asset Pipeline Simple Guide](https://designcode.commandrun.com/rails-asset-pipeline-simple-guide-830e2e666f6c)
 * [Code School RoR Cheatsheet](http://courseware.codeschool.com/rails_for_zombies_2_cheatsheets.pdf)
 * [Migrating From jQuery to Vanilla Javascript](https://gorails.com/episodes/migrating-from-jquery-to-vanilla-javascript)
+* [Deploy Ruby On Rails on
+Ubuntu 16.04 Xenial Xerus](https://gorails.com/deploy/ubuntu/16.04)
+* [Creating a Heroku-like Deployment Solution with Docker](https://semaphoreci.com/community/tutorials/creating-a-heroku-like-deployment-solution-with-docker)
+* [Secure your site with HTTPS](https://support.google.com/webmasters/answer/6073543?hl=en)
 
 # Herramientas
 * [Built With](https://builtwith.com/)
@@ -31,6 +35,8 @@ En esta sección se encuentran lecturas y herramientas que podrían ser de inter
 * [Markup Validation Service](https://validator.w3.org/)
 * [Can I use...?](http://caniuse.com/)
 * [WhatIsMyBrowser](https://www.whatismybrowser.com/)
+* [Postman](https://www.getpostman.com/)
+* [Let’s Encrypt](https://letsencrypt.org/)
 
 # Extras
 * [Ode to My Family](https://twitter.com/abt_programming/status/841251635292700672)
