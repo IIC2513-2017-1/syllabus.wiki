@@ -40,6 +40,7 @@ Ubuntu 16.04 Xenial Xerus](https://gorails.com/deploy/ubuntu/16.04)
 * [Postman](https://www.getpostman.com/)
 * [Let’s Encrypt](https://letsencrypt.org/)
 * [Cloudinary](http://cloudinary.com/)
+* [RapidAPI](https://rapidapi.com/)
 
 # Extras
 * [Ode to My Family](https://twitter.com/abt_programming/status/841251635292700672)
