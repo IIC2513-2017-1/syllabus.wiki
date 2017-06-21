@@ -44,6 +44,13 @@ Ubuntu 16.04 Xenial Xerus](https://gorails.com/deploy/ubuntu/16.04)
 * [RapidAPI](https://rapidapi.com/)
 * [ProgrammableWeb](https://www.programmableweb.com/)
 * [Mashape](https://www.mashape.com/)
+* [CircleCI](circleci.com)
+* [Codecov](https://codecov.io/)
+* [Corveralls](https://coveralls.io/)
+* [New Relic](https://newrelic.com/)
+* [Scout](https://scoutapp.com/)
+* [PaperTrail](https://papertrailapp.com/)
+* [Slack](https://slack.com/)
 
 # Extras
 * [Ode to My Family](https://twitter.com/abt_programming/status/841251635292700672)
